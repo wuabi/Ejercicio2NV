@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Sistema de Planilla</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sistema Planilla Empleados</h1>
+
+        <div class="formulario">
+
+            <div class="campo">
+                <label for="txtNombre">Nombre del Empleado: </label>
+                <input type="text" id="txtNombre" placeholder="Ingrese el nombre del empleado">
+            </div>
+
+            <div class="campo">
+                <label for="txtSalarioH">Salario por Hora: </label>
+                <input type="number" id="txtSalarioH" placeholder="Ingrese el salario por hora">
+            </div>
+
+            <div class="campo">
+                <label for="txtHorasT">Horas Trabajadas: </label>
+                <input type="number" id="txtHorasT" placeholder="Ingrese las horas trabajadas">
+            </div>
+
+            <div class="campo boton">
+                <button id="btnAgregar">Agregar Empleado</button>
+            </div>
+
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Lista de Empleados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Salario por Hora</th>
+                    <th>Horas Trabajadas</th>
+                    <th>Salario Base</th>
+                    <th>Salario Final</th>
+                </tr>
+            </thead>
+
+            <tbody id="detalleEmpleado"></tbody>
+        </table>
+
+    </div>
+
+    <div class="card resumen">
+
+        <p><strong>Total pagado en planilla: </strong> <span id="lblTotalP">0</span></p>
+        <p><strong>Empleado con mayor salario: </strong> <span id="lblMayor">0</span></p>
+        <p><strong>Empleado con menor salario: </strong> <span id="lblMenor">0</span></p>
+
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
